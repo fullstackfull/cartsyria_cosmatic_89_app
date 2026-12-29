@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- The first launch screen: the logo of the shop over its flat ground, drawn by the
+     platform before the runtime exists.
+
+     Deliberately flat, since splash tooling does not render gradients consistently,
+     and never white, which used to flash before the app's own opening took over. The
+     logo is one picture per density, because a splash drawable renders neither an SVG
+     nor a scaled bitmap: tool/generate_launch_assets.sh draws them. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:drawable="@color/launch_background" />
-    <item android:drawable="@drawable/splash_logo" android:gravity="center" />
+    <item android:drawable="@drawable/launch_logo" android:gravity="center" />
 </layer-list>
