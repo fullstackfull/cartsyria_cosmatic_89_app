@@ -269,7 +269,7 @@ class GardenColors {
       Color(0xFF8A9CB4), Color(0xFF5A708C), Color(0xFF2C425B),
     ],
     chart: [
-      Color(0xFF2661A9), Color(0xFFED6A1D), Color(0xFF008A6D), //
+      Color(0xFF2661A9), Color(0xFFE96616), Color(0xFF008A6D), //
       Color(0xFF7356CE), Color(0xFF807900), Color(0xFFA64D88),
     ],
   );
