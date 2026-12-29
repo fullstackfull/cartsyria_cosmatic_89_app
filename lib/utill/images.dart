@@ -6,7 +6,7 @@ class Images {
   static const String homeImage = 'assets/images/home.png';
   static const String officeImage = 'assets/images/office.png';
   static const String logo = 'assets/images/logo.png';
-  static const String logoSplash = 'assets/images/CART SYRIA LOGO-01.png';
+  static const String logoSplash = 'assets/images/logo_splash.png';
   static const String logoWithNameImage = 'assets/images/logo_with_name.png';
   static const String logoWithNameImageWhite = 'assets/images/logo_with_name_white.png';
   static const String messageImage = 'assets/images/inbox.png';
@@ -43,6 +43,8 @@ class Images {
   static const String currency = 'assets/images/currency.png';
   static const String noData = 'assets/images/no_data.png';
   static const String bag = 'assets/images/bag.png';
+  static const String sceneLight = 'assets/images/scene_light.webp';
+  static const String sceneDark = 'assets/images/scene_dark.webp';
   static const String placeholder = 'assets/images/placeholder_1x1.png';
   static const String aboutUs = 'assets/images/about_us.png';
   static const String contactUs = 'assets/images/contact_us.png';
