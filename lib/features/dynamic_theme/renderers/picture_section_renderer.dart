@@ -130,7 +130,7 @@ class _VideoBanner extends StatelessWidget {
 
   final ThemeSectionSchema section;
 
-  static const Color _ivory = Color(0xFFFFFDF7);
+  static const Color _ivory = Color(0xFFF4F7F9);
 
   /// The darkness the shop's editor begins with. The words stand under the film and need none of it:
   /// what a merchant asks for beyond it deepens the film, and with less it goes out later.
@@ -533,9 +533,9 @@ class _Gallery extends StatelessWidget {
                   end: Alignment.topCenter,
                   stops: [0, .7, 1],
                   colors: [
-                    Color(0xE604231A),
-                    Color(0xA604231A),
-                    Color(0x0004231A)
+                    Color(0xE6101B2C),
+                    Color(0xA6101B2C),
+                    Color(0x00101B2C)
                   ],
                 ),
               ),

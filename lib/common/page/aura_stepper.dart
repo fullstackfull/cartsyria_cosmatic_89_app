@@ -59,7 +59,7 @@ class AuraStepper extends StatelessWidget {
           decoration: BoxDecoration(
             color: isOverPhoto
                 ? look.isDark
-                    ? const Color(0xB3041A12)
+                    ? const Color(0xB30E1B2B)
                     : const Color(0xE6FFFFFF)
                 : garden.fill,
             borderRadius: BorderRadius.circular(
